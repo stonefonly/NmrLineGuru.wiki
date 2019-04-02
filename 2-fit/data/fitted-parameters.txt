@@ -1,0 +1,7 @@
+fitted parameters using generic_2_state model and Newton-active-set algorithm:
+
+Name                               K_D            k_off
+A10_x_wx-NmrLine.bestfit           7.715          538.194
+A10_x_wx-NmrLine.95%CI.low         7.431          538.193
+A10_x_wx-NmrLine.95%CI.high        8.033          538.196
+
