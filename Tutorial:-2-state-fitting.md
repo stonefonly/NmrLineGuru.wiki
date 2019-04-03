@@ -34,8 +34,30 @@ The lineshape fitting procedure is the inverse of simulation. In simulation, you
 
 The folloiwng links point to zipped `Data` folders containing both example input lineshape datasets and output fitted results. Download and unzip to see how they look like.
 
-1. [single dataset and best fit](2-fit/example1): 
+1. [single dataset only](2-fit/example1.zip): 
 
-2. single dataset w/z Monte Carlo
++ There is only 1 input lineshape dataset `A10_x_wx-NmrLine` (simulated with the 2-state simulation GUI and default parameters). 
++ Other files are fitting outputs by fitting this dataset with the 2-state fitting GUI and default paraemters: automatic lorenzian line fit for the first and last line to estimate the frequency (w0) and line width (dw) of the resonance for the free (P) and bound (PL) species; fitted line vs. the input raw data poins of all lines; fitted parameters (K_D and k_off); fitting statistics (R^2 and sum of squares).
++ The optimization algorithm only runs once to search the best-fit parameters satisfying the input dataset. No Monte Carlo resamplings and runs to determine the 95% CI of fitted parameters.
 
-3. 
+2. [single dataset with Monte Carlo](2-fit/example2.zip):
+
++ Input dataset and most of the output files are the same as Example 1.
++ Only difference is that the "Monte Carlo" option was selected in the GUI so input data were automatically resampled and re-run for at least 50 times to determine the 95% CI of fitted parameters.
++ The low and high boundries of the determined 95% CI are reported together with the best-fit values for each fitted parameters. You can report the 95% CI as X +- Y: X is the mean of the fitted low and high boundries; Y is the half width of the interval. 
+
+3. [single dataset and fitting line frequency/width](2-fit/example3.zip):
++ Input dataset and most of the output files are the same as example 1.
++ Only difference is: if you suspect that the automatic lorenzian line fit for last line (and/or the first line) didn't get the correct frequency (w0) and line width (dw) of the resonance for the bound PL species (and/or the free P species), you can specify these values by creating a text file `PL.txt` (and/or `P.txt`) in the correspoinding dataset folder (e.g. `A10_x_wx-NmrLine` here). 
++ This example dataset contains a `PL.txt` in the input dataset folder `A10_x_wx-NmrLine`. The `PL.txt` contains two lines: first line is `400 600` and second line is `90 110`. This is to tell the fitting programe to search the optimal frequency between 400 and 600 s<sup>-1</sup> and optimal line width between 90 and 110 s<sup>-1</sup> for the `PL` state of this `A10_x_wx-NmrLine` resonance, instead of using the estimated values from the automatic lorenzian line fit. If the two values in the first/last line are the same, it's to tell the programe to fix the frequency/width at the specified value instead of searching it.
++ The best frequency/width values are reported in the same `fitted-parameters.txt` along with other thermodynamic or kinetic parameters.
++ You can fitting line frequency/width for only 1 or any dataset if you have multiple input datasets. Just put the line frequency/width file(s) for the corresponding species in the corresponding dataset folder.
+
+4. [multiple datasets and global fitting](2-fit/example4.zip): 
++ This example differ from Example 1 by having another input lineshape dataset `D22_x_wx-NmrLine`.
++ The two input lineshape datasets (each for a resonance) have the same experimental conditions and thermodynamic/kinetic parameters but different frequency/width, i.e. different resonances of the same molecule from the same experiment.
++ The programe performes automatic lorenzian line fit (or read the line frequency/width file if found) for each dataset seperately and fit the thermodynamic/kinetic parameters globally.
++ The fitted parameters for each dataset, both the shared thermodynamic/kinetic parameters and the resonance-specific frequency/width parameters (if any) are reported in the same `fitted-parameters.txt`.
++ You can put any number of datasets in the input data folder (slower fitting if too many) and global fitting will be automatically performed for all of them.
+
+After going through the examples above, please feel free to use any combinations to fit your data: single dataset (individual fitting) or multiple datasets (global fitting), best fit only (the default) or Monte Carlo, automatic lorenzian line fit (the default) or fitting line frequency/width of any species for any dataset.

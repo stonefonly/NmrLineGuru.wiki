@@ -218,10 +218,42 @@ $(document).ready(function () {
 <h2>Example input data and fitted results</h2>
 <p>The folloiwng links point to zipped <code>Data</code> folders containing both example input lineshape datasets and output fitted results. Download and unzip to see how they look like.</p>
 <ol style="list-style-type: decimal">
-<li><p><a href="2-fit/example1">single dataset and best fit</a>:</p></li>
-<li><p>single dataset w/z Monte Carlo</p></li>
-<li></li>
+<li><a href="2-fit/example1.zip">single dataset only</a>:</li>
 </ol>
+<ul>
+<li>There is only 1 input lineshape dataset <code>A10_x_wx-NmrLine</code> (simulated with the 2-state simulation GUI and default parameters).</li>
+<li>Other files are fitting outputs by fitting this dataset with the 2-state fitting GUI and default paraemters: automatic lorenzian line fit for the first and last line to estimate the frequency (w0) and line width (dw) of the resonance for the free (P) and bound (PL) species; fitted line vs. the input raw data poins of all lines; fitted parameters (K_D and k_off); fitting statistics (R^2 and sum of squares).</li>
+<li>The optimization algorithm only runs once to search the best-fit parameters satisfying the input dataset. No Monte Carlo resamplings and runs to determine the 95% CI of fitted parameters.</li>
+</ul>
+<ol start="2" style="list-style-type: decimal">
+<li><a href="2-fit/example2.zip">single dataset with Monte Carlo</a>:</li>
+</ol>
+<ul>
+<li>Input dataset and most of the output files are the same as Example 1.</li>
+<li>Only difference is that the “Monte Carlo” option was selected in the GUI so input data were automatically resampled and re-run for at least 50 times to determine the 95% CI of fitted parameters.</li>
+<li>The low and high boundries of the determined 95% CI are reported together with the best-fit values for each fitted parameters. You can report the 95% CI as X +- Y: X is the mean of the fitted low and high boundries; Y is the half width of the interval.</li>
+</ul>
+<ol start="3" style="list-style-type: decimal">
+<li><a href="2-fit/example3.zip">single dataset and fitting line frequency/width</a>:</li>
+</ol>
+<ul>
+<li>Input dataset and most of the output files are the same as example 1.</li>
+<li>Only difference is: if you suspect that the automatic lorenzian line fit for last line (and/or the first line) didn’t get the correct frequency (w0) and line width (dw) of the resonance for the bound PL species (and/or the free P species), you can specify these values by creating a text file <code>PL.txt</code> (and/or <code>P.txt</code>) in the correspoinding dataset folder (e.g. <code>A10_x_wx-NmrLine</code> here).</li>
+<li>This example dataset contains a <code>PL.txt</code> in the input dataset folder <code>A10_x_wx-NmrLine</code>. The <code>PL.txt</code> contains two lines: first line is <code>400 600</code> and second line is <code>90 110</code>. This is to tell the fitting programe to search the optimal frequency between 400 and 600 s<sup>-1</sup> and optimal line width between 90 and 110 s<sup>-1</sup> for the <code>PL</code> state of this <code>A10_x_wx-NmrLine</code> resonance, instead of using the estimated values from the automatic lorenzian line fit. If the two values in the first/last line are the same, it’s to tell the programe to fix the frequency/width at the specified value instead of searching it.</li>
+<li>The best frequency/width values are reported in the same <code>fitted-parameters.txt</code> along with other thermodynamic or kinetic parameters.</li>
+<li>You can fitting line frequency/width for only 1 or any dataset if you have multiple input datasets. Just put the line frequency/width file(s) for the corresponding species in the corresponding dataset folder.</li>
+</ul>
+<ol start="4" style="list-style-type: decimal">
+<li><a href="2-fit/example4.zip">multiple datasets and global fitting</a>:</li>
+</ol>
+<ul>
+<li>This example differ from Example 1 by having another input lineshape dataset <code>D22_x_wx-NmrLine</code>.</li>
+<li>The two input lineshape datasets (each for a resonance) have the same experimental conditions and thermodynamic/kinetic parameters but different frequency/width, i.e. different resonances of the same molecule from the same experiment.</li>
+<li>The programe performes automatic lorenzian line fit (or read the line frequency/width file if found) for each dataset seperately and fit the thermodynamic/kinetic parameters globally.</li>
+<li>The fitted parameters for each dataset, both the shared thermodynamic/kinetic parameters and the resonance-specific frequency/width parameters (if any) are reported in the same <code>fitted-parameters.txt</code>.</li>
+<li>You can put any number of datasets in the input data folder (slower fitting if too many) and global fitting will be automatically performed for all of them.</li>
+</ul>
+<p>After going through the examples above, please feel free to use any combinations to fit your data: single dataset (individual fitting) or multiple datasets (global fitting), best fit only (the default) or Monte Carlo, automatic lorenzian line fit (the default) or fitting line frequency/width of any species for any dataset.</p>
 </div>
 
 
