@@ -10,7 +10,7 @@ The GUI is pretty self-explanatory. It shows the model, model assumptions, and e
 
 **Experimental conditions**: the total P or total L concentrations could be a single number (e.g. `300 uM` as shown for total P) if same for all titration points, or a full list (e.g. `0 100 200 300 600 900` as shown for total L) if different for all titration points. 
 
-**Binding parameters** are the thermodynamic and kinetic constants for describing the binding system. We use equilibrium dissociation constant `K_D` and the off rate `k_off`. The on rate k_on will be automatically calculated. 
+**Binding parameters** are the thermodynamic and kinetic constants for describing the binding system. We use equilibrium dissociation constant `K_D` and the kinetic off rate `k_off`. The on rate k_on will be automatically calculated. 
 
 **Resonance parameters of each species** are specific for the resonance you want to simulate. They are all in `angular frequency` (i.e. rad/s, not Hertz; 1 Hertz = 2*Pi rad/s) to be consistent with the off-rate unit. Example input values are for a resonance named `A10` with native chemcial shift at `0 rad/s` for the unbound (free) `P` species and `500 rad/s` for the bound `PL` species; the line width is `100 rad/s` for both species. 
 

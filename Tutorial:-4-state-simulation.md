@@ -15,10 +15,10 @@ The `4-state` model contains 4 ligand binding steps (A1, B2, B1, and A2) and 4 N
 + The free molecule P has two binding sites, `A` and `B`.
 + Site A can bind a ligand L first (step A1) to form the intermediate PL species and then site B binds another L (step B2) to form the final LPL species.
 + Alternatively, site B can bind a ligand L first (step B1) to form the intermediate LP species and then site A binds another L (step A2) to form the final LPL species.
-+ Each of the four binding steps is described by an equilibrium dissociation constant `K_D` and the kinetic off rate `k_off`
-+ Due to the principle of thermodynamic cycles, only 3 of the four equilibrium dissociation constants are independant and the fourth can be calculated based on the first three.
++ Each of the four binding steps is described by an equilibrium dissociation constant `K_D` and the kinetic off rate `k_off`.
++ Due to the principle of thermodynamic cycles, only three of the four equilibrium dissociation constants are needed and the fourth can be calculated based on the first three.
 + If the two binding sites are independant, i.e. no cooperativity, steps A1 and A2 should have same K_D and k_off values. So are steps B1 and B2.
-+ In reality, the two binding sites can have similar or different binding affinities and kinetic off rates, depending on how similar they are.
++ In addition, the two binding sites can have similar or different binding affinities and kinetic off rates, depending on how similar the two sites are.
 
 With the 4-state model, a resonance can have 4 states corresponding to the 4 NMR observable species (P, PL, LP and LPL). Each state can have different or similar frequencies (w0_P,  w0_PL, w0_LP, and w0_LPL) and line widths (dw_P,  dw_PL, dw_LP, and dw_LPL). 
 
