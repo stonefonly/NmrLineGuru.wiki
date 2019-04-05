@@ -61,3 +61,9 @@ The folloiwng links point to zipped `Data` folder containing both example input 
 + You can have any number of lineshape datasets in the input data folder (slow fitting if too many) and global fitting will be automatically performed using all of them.
 
 After going through the examples above, please feel free to use any combinations of the demonstrated options to fit your data: single dataset (individual fitting) or multiple datasets (global fitting), best fit only (the default) or Monte Carlo, automatic lorenzian line fit (the default) or fitting line frequency/width of any species for any resonance. It is better to globally fit several datasets with the default options first to have an idea about the data. Then remove noisy datasets and try the good ones again with fitting line frequency/width if necessary to improve the results.
+
+## More examples
+
+For more examples, please refer to our publication:
+
+> C Feng, EL Kovrigin and CB Post (2019). NmrLineGuru: Standalone and User-Friendly GUIs for Fast 1D NMR Lineshape Simulation and Analysis of Multi-State Equilibrium Binding Models. Submitted to Scientific Reports.

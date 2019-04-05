@@ -23,3 +23,9 @@ The `4-state` model contains 4 ligand binding steps (A1, B2, B1, and A2) and 4 N
 With the 4-state model, a resonance can have 4 states corresponding to the 4 NMR observable species (P, PL, LP and LPL). Each state can have different or similar frequencies (w0_P,  w0_PL, w0_LP, and w0_LPL) and line widths (dw_P,  dw_PL, dw_LP, and dw_LPL). 
 
 To simulate the NMR lineshape of a resonance, both the thermodynamic/kinetic parameters (three K_D values and four k_off values) and the resonance-specific parameters (w0_\* and dw_\*) are needed.
+
+## More examples
+
+For more examples, please refer to our publication:
+
+> C Feng, EL Kovrigin and CB Post (2019). NmrLineGuru: Standalone and User-Friendly GUIs for Fast 1D NMR Lineshape Simulation and Analysis of Multi-State Equilibrium Binding Models. Submitted to Scientific Reports.

@@ -37,3 +37,9 @@ The GUI is pretty self-explanatory. It shows the model, model assumptions, and e
 + The simulated output figures can be saved in different selected formats (.PNG, .EPS, and .FIG) in the specified folder. 
 + The sampled lineshape data points with noise can also be saved in .TXT format for future analysis (e.g fitting) if the `TXT` box is ticked.
 + If concentration change of each species is simulated, the data will also be saved in the same folder and same chosen formats as the simulated lineshape data.
+
+## More examples
+
+For more examples, please refer to our publication:
+
+> C Feng, EL Kovrigin and CB Post (2019). NmrLineGuru: Standalone and User-Friendly GUIs for Fast 1D NMR Lineshape Simulation and Analysis of Multi-State Equilibrium Binding Models. Submitted to Scientific Reports.

@@ -19,3 +19,9 @@ The `3-state` model contains a ligand binding step (A) followed by an isomerizat
 With the 3-state model, a resonance can have 3 states corresponding to the 3 NMR observable species (P, PL and P'L). Each state can have different or similar frequencies (w0_P,  w0_PL, and w0_P'L) and line widths (dw_P,  dw_PL, and dw_P'L). 
 
 To simulate the NMR lineshape of a resonance, both the thermodynamic/kinetic parameters (K_D, K_eq, k_off, and k_rev) and the resonance-specific parameters (w0_\* and dw_\*) are needed.
+
+## More examples
+
+For more examples, please refer to our publication:
+
+> C Feng, EL Kovrigin and CB Post (2019). NmrLineGuru: Standalone and User-Friendly GUIs for Fast 1D NMR Lineshape Simulation and Analysis of Multi-State Equilibrium Binding Models. Submitted to Scientific Reports.
