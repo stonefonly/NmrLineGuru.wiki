@@ -1,5 +1,5 @@
 Please download, install and start **NmrLineGuru** according to the repo page:   
-https://github.com/stonefonly/NmrLineGuru
+https://stonefonly.github.io/NmrLineGuru/
 
 After starting the software, a GUI selector will appear:
 
