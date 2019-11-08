@@ -1,8 +1,0 @@
-fitted parameters using generic_3_state model and Newton-active-set algorithm:
-
-Name                               K_D_A          K_eq_B         k_off_A        k_rev_B        w0_PL          w0_P'L         dw_PL          dw_P'L         
-G43N-HN_x_w1.bestfit               39.664         0.331          50000.000      14.266         34171.564      34171.648      120.000        164.950        
-
-Name                               K_D_A          K_eq_B         k_off_A        k_rev_B        w0_PL          w0_P'L         dw_PL          dw_P'L         
-W28N-HN_x_w2.bestfit               39.664         0.331          50000.000      14.266         24900.000      24769.161      180.000        130.000        
-
