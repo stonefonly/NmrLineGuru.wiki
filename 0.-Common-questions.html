@@ -368,34 +368,44 @@ summary {
 <div id="what-is-the-meaning-of-the-following-words-in-these-tutorials-state-species-resonance-peak-line" class="section level3">
 <h3>What is the meaning of the following words in these tutorials: state, species, resonance, peak, line?</h3>
 <p>These are commonly used words in Multi-State Equilibrium Models and NMR titration studies:<br />
-+ A <code>state</code> or <code>species</code> is a unique molecular structure formed in a binding equalibrium. For example, the apo or bound state of a protein with one binding site; the apo, singly ligated, or doubly ligated form of a protein with two binding sites; a protein in inactive form or active form.<br />
++ A <code>state</code> or <code>species</code> is a unique molecular structure formed in a binding equilibrium. For example: the apo or bound state of a protein with one binding site; the apo, singly ligated, or doubly ligated form of a protein with two binding sites; a protein in an inactive form or active form.<br />
 + A <code>resonance</code> or <code>peak</code> is the observed signal in a 1D or 2D NMR spectrum. In a protein 2D HSQC spectrum, it is usually from a residue bond (e.g. N-H bond) reflecting the exchanging <code>states</code> or <code>species</code> in equilibrium.<br />
-+ A <code>Line</code> is a 1D spectrum region or a 1D slice from a 2D spectrum for a resonance. In a NMR titration experiment, we have a line from each spectrum of each titration point for each interested resonance.</p>
++ A <code>Line</code> is a 1D spectral region or a 1D slice from a 2D spectrum for a resonance. In a NMR titration experiment, we have a line from each spectrum of each titration point for each interested resonance.<br />
++ Check <a target="_blank" href="https://www.nature.com/articles/s41598-019-52451-8/figures/3"><code>this link</code></a> for some two-state lineshape examples shown in our paper. For each condition, there are 6 lines simulated for the same resonance corresponding to different titration points. The first line is for the purely apo state <code>P</code> while the last line is for the purely (or almost purely) saturated state <code>PL</code>. The lines for the intermediate states reflect both the P and PL states which are in equilibrium and their appearance is depending on both K<SUB>D</SUB> and k<sub>off</sub>. So both the thermodynamic and kinetic parameters can be determined by fitting the lineshape data.</p>
 </div>
 <div id="how-to-perform-a-nmr-titration-experiment" class="section level3">
 <h3>How to perform a NMR titration experiment?</h3>
-<p>We typically have an isotope (usually 15N or 13C) labeled sample for one of the binding molecule (usually a protein, or P) and collect a NMR spectrum (1D or 2D, usually 2D HSQC) for the apo state. Then gradually add another binding molecule (usually unlabeled ligand, or L) to collect a series of spectra at each titration point with different L/P ratio.</p>
-<p>The ligand could be added in different ways according to the solubility:<br />
-+ If the ligand can solve at above 10x the final ligand concentration of the last titration point, a high-concentration ligand solution may be prepared in the SAME buffer as the protein by dialysis and gradually added to the protein sample. The sample volume change from the first to the last titration point should be less than 10% and the concentrations at each titration point should be re-calculated.<br />
-+ If the ligand can solve at above 2x the final ligand concentration of the last titration point, a protein sample with 2x the final ligand concentration may be prepared and gradually added to another protein sample whihc has no ligand. Both samples should be in the SAME buffer with the same protein concentration. This is the preferred method for keeping constant protein concentration during titration.<br />
-+ If the ligand can solve between 1-2x the final ligand concentration of the last titration point, the previous method can still be used but will need more ligated protein sample. Or you can consider the following method.<br />
-+ For other cases, the ligand should be solved in a buffer, dialysed extensively against pure water to remove any salt, aliquotted in vials, and lyophilized. The protein sample will be sequentially mixed with the lyophilized ligand, centrifuged, and used to collect data for each titration point.</p>
+<p>We typically have an isotope (usually 15N or 13C) labeled sample for one of the binding molecule (usually a protein, or P) and collect a NMR spectrum (1D or 2D, usually 2D HSQC) for the apo state. Then gradually add another binding molecule (usually unlabeled ligand, or L) to collect a series of spectra at each titration point with different L/P molar ratios.</p>
+<p><strong>Here are some practical considerations for designing titration points:</strong><br />
++ A typical range for your total P concentration is 1-100 x K<SUB>D</SUB>. The maximal range is about 0.1-1000 x K<SUB>D</SUB>. You cannot capture the binding process very well if your total P concentration is less than 0.1 x K<SUB>D</SUB> or above 1000 x K<SUB>D</SUB>.<br />
++ You should add enough L (usually 2-10 x your total P concentration) to reach saturation or at least close to saturation for your last titration point.<br />
++ The intermediate titration points (between 0 and the final) should be well designed to capture the non-plateau region on the expected binding curve. There should be at least 5-8 intermediate titration points to help capture the whole binding process.</p>
+<p><strong>The ligand could be added in different ways according to the solubility:</strong><br />
++ If the ligand can dissolve at above 10 x <code>the final ligand concentration of the last titration point</code>, a high-concentration ligand solution may be prepared in the SAME buffer as the protein by dialysis and gradually added to the protein sample. The sample volume change from the first to the last titration point should be less than 10% and the concentration at each titration point should be carefully re-calculated due to volume change.<br />
++ If the ligand can dissolve at above 2 x <code>the final ligand concentration of the last titration point</code>, a protein sample with 2 x <code>the final ligand concentration</code> may be prepared and gradually added to another protein sample which has no ligand. Both samples should be in the SAME buffer and have the same protein concentration. This is the preferred method for keeping constant protein concentration during titration.<br />
++ If the ligand can dissolve between 1-2 x <code>the final ligand concentration of the last titration point</code>, the previous method can still be used but will need more ligated protein sample. Or you can consider the following method.<br />
++ For other cases, the ligand should be dissolved in a buffer, dialyzed extensively against pure water to remove any salt, aliquoted in vials, and lyophilized. The protein sample will be sequentially mixed with the lyophilized ligand, centrifuged, and used to collect spectrum data for each titration point.</p>
 </div>
 <div id="what-are-the-meanings-of-parameters-in-the-guis" class="section level3">
 <h3>What are the meanings of parameters in the GUIs?</h3>
-<p>Please read the corresponding tutorial for details and examples. If the parameter name is in blue, a tooltip will show up after keeping mouse pointer on it for 2 seconds.</p>
+<p>Please read the corresponding tutorial for details and examples. If the parameter name is in blue, a tool-tip will show up after keeping your mouse pointer on it for 2 seconds.</p>
 </div>
 <div id="how-to-know-if-the-fitting-guis-are-running" class="section level3">
 <h3>How to know if the fitting GUIs are running?</h3>
-<p>When a fitting GUI is running, the mouse pointer icon will change to a spinning wheel if pointing to the GUI window. Also you will see high cpu usage in the system monitor of your operating system.</p>
+<p>When a fitting GUI is running, the mouse pointer icon will change to a spinning wheel if your mouse pointer is positioned on the GUI window. Also you will see high CPU usage in the system monitor or task manager of your operating system.</p>
 </div>
 <div id="how-long-the-fitting-guis-will-run" class="section level3">
 <h3>How long the fitting GUIs will run?</h3>
-<p>The time to fit will grow rapidly if fitting many parameters, using many input datasets, or using Monte Carlo runs to estimate the 95% confidence intervals of fitting parameters. So it is better to performe some simple tests first before the final production run which may take tens of hours.</p>
+<p>The time to fit lineshape data will grow rapidly if you<br />
++ fit many parameters without enough constrains, or<br />
++ use many input datasets for global fitting, or<br />
++ use Monte Carlo runs to estimate the 95% confidence intervals of fitting parameters.<br />
+So it is better to perform some simple and small-scale tests first before the final production run, which may take hours or even tens of hours.</p>
 </div>
 <div id="what-if-a-fitting-runs-too-long-than-expected" class="section level3">
 <h3>What if a fitting runs too long than expected?</h3>
-<p>Sometimes a fitting may stuck due to unexpected reason. If you believe this is the case, you can terminate the session via Task Manager on Windows or the <code>kill &lt;SESSION-ID&gt;</code> command on Linux. Trying a different fitting algorithm may help solve the problem. See more about the fitting algorithms in the <code>2. Two state fitting</code> tutorial.</p>
+<p>Sometimes a fitting process may be stuck due to unexpected reasons. If you believe this is the case, you can terminate the session via Task Manager on Windows or the <code>kill &lt;SESSION-ID&gt;</code> command on Linux.<br />
+Trying a different fitting algorithm may help solve the problem. Check more details about the fitting algorithms in the <code>2. Two state fitting</code> tutorial.</p>
 </div>
 
 
