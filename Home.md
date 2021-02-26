@@ -13,8 +13,10 @@ Please read the tutorials listed on the right side for how to correctly use thes
 
 **Note:**  
 
-**Please read "`0. common questions`" first for basic concepts and how to properly collect NMR titration data.**  
+**Please read "`0. common questions`" first for basic concepts and how to properly collect experimental NMR titration data.**  
 
 **Before you use NmrLineGuru for your own data or project, please repeat the example simulations/fittings in the tutorials and make sure you can reproduce the example results.**   
 
 **This software simulate and fit 1D NMR lineshape. If your data is 2D, please use the sparky plugin to extract 1D, see "`7. Sparky plugin guide`". If it's already 1D, check our format guide "`8. Lineshape data format`" to make sure it is compatible.**
+
+**You can use fitted parameters to run simulations, or use simulated data to test fittings. The combination of simulation and fitting can help you better understand your data.**
