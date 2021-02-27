@@ -19,4 +19,4 @@ Please read the tutorials listed on the right side for how to correctly use thes
 
 **This software simulate and fit 1D NMR lineshape. If your data is 2D, please use the sparky plugin to extract 1D, see "`7. Sparky plugin guide`". If it's already 1D, check our format guide "`8. Lineshape data format`" to make sure it is compatible.**
 
-**You can use fitted parameters to run simulations, or use simulated data to test fittings. The combination of simulation and fitting can help you better understand your data.**
+**You can use the fitted parameter values to run simulations, or use the simulated data to test fittings. The combination of simulation and fitting can help you better understand your data.**
